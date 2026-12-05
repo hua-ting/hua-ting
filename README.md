@@ -6,12 +6,14 @@
 
 <div align="center">
   <a href="https://github.com/hua-ting/shiguang-download"><img src="https://img.shields.io/badge/精选作品-263633?style=for-the-badge" alt="精选作品"></a>
-  <a href="https://github.com/hua-ting/huating-portfolio"><img src="https://img.shields.io/badge/个人作品集-263633?style=for-the-badge" alt="个人作品集"></a>
+  <a href="https://hua-ting.github.io/huating-portfolio/"><img src="https://img.shields.io/badge/个人作品集-263633?style=for-the-badge" alt="个人作品集"></a>
   <a href="https://github.com/hua-ting/shiguang-download/releases"><img src="https://img.shields.io/badge/最新版本-263633?style=for-the-badge" alt="最新版本"></a>
   <a href="https://github.com/hua-ting/shiguang-download/issues"><img src="https://img.shields.io/badge/交流反馈-263633?style=for-the-badge" alt="交流反馈"></a>
 </div>
 
 ## About Me
+
+作品集：[在线访问](https://hua-ting.github.io/huating-portfolio/) · [查看源码](https://github.com/hua-ting/huating-portfolio)
 
 - **专注方向** · Java 后端开发与 AI 应用工程，关注 RAG、Agent 与工程化落地。
 - **工程理念** · 从真实痛点出发，追求开箱即用、持续迭代的完整软件交付，不止于 Demo。
