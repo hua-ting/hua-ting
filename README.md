@@ -1,47 +1,111 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" width="1200" alt="HUA-TING — Java Backend · AI Application Engineering · Practical Tools。From Idea to Shippable Software — 从想法，到可交付的作品。">
+</picture>
+
 <div align="center">
-
-![华挺 · 从想法到可以使用的作品](assets/banner.svg)
-
-**Java 后端 · AI 应用开发 · 实用工具**
-
-把重复的事情交给程序，把时间留给真正想做的事。
-
-[拾光下载](https://github.com/hua-ting/shiguang-download) · [个人作品集](https://github.com/hua-ting/huating-portfolio) · [获取最新版本](https://github.com/hua-ting/shiguang-download/releases/latest)
-
+  <a href="https://github.com/hua-ting/shiguang-download"><img src="https://img.shields.io/badge/精选作品-263633?style=for-the-badge" alt="精选作品"></a>
+  <a href="https://github.com/hua-ting/huating-portfolio"><img src="https://img.shields.io/badge/个人作品集-263633?style=for-the-badge" alt="个人作品集"></a>
+  <a href="https://github.com/hua-ting/shiguang-download/releases"><img src="https://img.shields.io/badge/最新版本-263633?style=for-the-badge" alt="最新版本"></a>
+  <a href="https://github.com/hua-ting/shiguang-download/issues"><img src="https://img.shields.io/badge/交流反馈-263633?style=for-the-badge" alt="交流反馈"></a>
 </div>
 
-### 你好，我是华挺
+## About Me
 
-关注 Java 后端和 AI 应用开发，也喜欢从身边的小需求出发，把想法做成能打开、能使用、能持续改进的小工具。
+- **专注方向** · Java 后端开发与 AI 应用工程，关注 RAG、Agent 与工程化落地。
+- **工程理念** · 从真实痛点出发，追求开箱即用、持续迭代的完整软件交付，不止于 Demo。
+- **当前状态** · 持续打磨开源工具与 AI Agent 工程项目，更多作品陆续整理开源中。
 
-最近在做 **拾光下载**：起点是「一批视频链接，为什么要重复操作这么多次」，后来逐步加入素材整理、尺寸适配、数据统计和个性化界面。现在把完整版本开源，记录从需求到发布的过程。
+## Featured Project
 
-### 正在打磨
+### [拾光下载 · Shiguang Download](https://github.com/hua-ting/shiguang-download) [![Release](https://img.shields.io/github/v/release/hua-ting/shiguang-download?style=flat-square&color=10b981)](https://github.com/hua-ting/shiguang-download/releases) [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-43564f?style=flat-square)](https://github.com/hua-ting/shiguang-download/blob/main/LICENSE)
 
-<a href="https://github.com/hua-ting/shiguang-download"><img src="https://raw.githubusercontent.com/hua-ting/shiguang-download/main/docs/banner.svg" width="100%" alt="拾光下载：Windows 本地批量下载与素材整理工具" /></a>
+Windows 本地抖音批量下载与素材整理工具。一次完整的**全栈自动化与本地桌面端工程化交付实践**。
 
-**[拾光下载 · Shiguang Download](https://github.com/hua-ting/shiguang-download)**
+<!-- 架构示意图，并非产品截图；后续可替换为 shiguang-download 的实机截图路径。替换时同步更新 picture 内的 source/srcset、img/src 与 alt。 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shiguang-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/shiguang-card-light.svg">
+  <img src="assets/shiguang-card-light.svg" width="1200" alt="拾光下载架构示意：分享链接进入本地任务队列，经 Playwright 解析、FFmpeg 处理，输出分类素材与 Excel 报表；由 C# 启动器启动本机服务。">
+</picture>
 
-Windows 本地运行的抖音素材整理工具。批量处理视频与图集，自定义命名和输出尺寸，选择性导出互动数据，也能换上喜欢的字体、颜色与背景。
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <strong>核心能力</strong>
+      <ul>
+        <li>批量视频 / 图集抓取与分类</li>
+        <li>FFmpeg 尺寸适配与自定义命名</li>
+        <li>互动数据提取与 Excel 统计导出</li>
+        <li>免安装 C# 启动器封装与外观自定义</li>
+      </ul>
+    </td>
+    <td width="42%" valign="top">
+      <strong>工程与交付</strong>
+      <p><code>Node.js</code> · <code>Playwright</code> · <code>FFmpeg</code><br><code>JavaScript</code> · <code>C# Launcher</code></p>
+      <p>本机处理 · 可配置任务队列<br>Windows x64 免安装包 · 完整源码</p>
+      <a href="https://github.com/hua-ting/shiguang-download">查看实现 →</a> &nbsp; <a href="https://github.com/hua-ting/shiguang-download/releases">下载使用 →</a>
+    </td>
+  </tr>
+</table>
 
-`Node.js` · `Playwright` · `FFmpeg` · `JavaScript` · `Windows / C# Launcher`
+## On the Horizon
 
-[查看源码 →](https://github.com/hua-ting/shiguang-download)　[下载使用 →](https://github.com/hua-ting/shiguang-download/releases/latest)　[问题与建议 →](https://github.com/hua-ting/shiguang-download/issues)
+以下项目正在开发与整理，尚未发布；开源后会在这里补上仓库入口。
 
-### 技术方向
+<!-- 新增或发布作品时：只需替换对应 td 中的标题行、状态徽章行和简介 p 行；发布后将 strong 标题改为指向真实仓库的 a 链接。新增卡片可复制整段 td，每个 tr 保持两列。 -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI Agent 工程实践项目</strong>
+      <p><img src="https://img.shields.io/badge/status-Building-3f5c52?style=flat-square&amp;labelColor=252c2a" alt="Building · 开发中"></p>
+      <p>聚焦 RAG 检索、工具调用（MCP / Function Calling）、记忆管理与评测体系的端到端 AI 应用。</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Java 后端工程与实用工具</strong>
+      <p><img src="https://img.shields.io/badge/status-Coming_Soon-46505b?style=flat-square&amp;labelColor=252c2a" alt="Coming Soon · 尚未发布"></p>
+      <p>围绕 Spring Boot、MySQL、Redis 与 Spring AI 构建的后端服务与效率工具。</p>
+    </td>
+  </tr>
+</table>
 
-| 方向 | 正在关注与实践 |
-| --- | --- |
-| 后端开发 | Java、Spring Boot、MySQL、Redis |
-| AI 应用 | Spring AI、LangChain4j、RAG、Agent、向量检索 |
-| 工具与体验 | 自动化、本地应用、清晰的界面、可交付的软件 |
+## Tech Stack
 
-### 更多关于我
+<table>
+  <tr>
+    <th align="left">Backend</th>
+    <td>
+      <img src="https://img.shields.io/badge/Java-34423d?style=flat-square" alt="Java">
+      <img src="https://img.shields.io/badge/Spring_Boot-34423d?style=flat-square" alt="Spring Boot">
+      <img src="https://img.shields.io/badge/MySQL-34423d?style=flat-square" alt="MySQL">
+      <img src="https://img.shields.io/badge/Redis-34423d?style=flat-square" alt="Redis">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">AI &amp; LLM</th>
+    <td>
+      <img src="https://img.shields.io/badge/Spring_AI-34423d?style=flat-square" alt="Spring AI">
+      <img src="https://img.shields.io/badge/LangChain4j-34423d?style=flat-square" alt="LangChain4j">
+      <img src="https://img.shields.io/badge/RAG-34423d?style=flat-square" alt="RAG">
+      <img src="https://img.shields.io/badge/AI_Agent-34423d?style=flat-square" alt="AI Agent">
+      <img src="https://img.shields.io/badge/Vector_Search-34423d?style=flat-square" alt="Vector Search">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Delivery &amp; Tools</th>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-34423d?style=flat-square" alt="Node.js">
+      <img src="https://img.shields.io/badge/Playwright-34423d?style=flat-square" alt="Playwright">
+      <img src="https://img.shields.io/badge/FFmpeg-34423d?style=flat-square" alt="FFmpeg">
+      <img src="https://img.shields.io/badge/Git-34423d?style=flat-square" alt="Git">
+      <img src="https://img.shields.io/badge/Docker-34423d?style=flat-square" alt="Docker">
+    </td>
+  </tr>
+</table>
 
-- [个人作品集仓库](https://github.com/hua-ting/huating-portfolio)：项目经历与技术方向。
-- 我喜欢从实际使用反馈出发改进功能，也在练习把文档、发布和维护做好。
-- 交流项目问题，欢迎在对应仓库开 Issue。能复现的问题、清楚的使用场景，对我很有帮助。
-
----
-
-<div align="center"><sub>小步实现，认真交付。Keep building, keep learning.</sub></div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer-light.svg" width="1200" alt="Keep building, keep shipping. — HUA-TING">
+</picture>

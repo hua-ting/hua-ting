@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title"><title id="title">HUA-TING · Backend, AI and practical tools</title>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d3dfd7" stroke-width="0.75"/></pattern>
+    <radialGradient id="halo" cx="84%" cy="20%" r="70%"><stop stop-color="#c8ded0" stop-opacity="0.24"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade"><stop offset="0.35" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white" stop-opacity="0.6"/></linearGradient>
+    <mask id="grid-mask"><rect width="1200" height="280" fill="url(#fade)"/></mask>
+    <clipPath id="edge"><rect x="0.5" y="0.5" width="1199" height="279" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="280" fill="#ffffff"/>
+    <rect width="1200" height="280" fill="url(#halo)"/>
+    <rect width="1200" height="280" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <path d="M48 48h32" stroke="#375e48" stroke-width="3"/>
+    <rect x="866" y="40" width="286" height="33" rx="5" fill="#edf3ef" stroke="#d4dfd8"/>
+    <text x="1009" y="62" font-family="Segoe UI, Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#44584d" text-anchor="middle" letter-spacing="2">BACKEND · AI · TOOLS</text>
+    <text x="45" y="128" font-family="Segoe UI, Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="70" fill="#17221d" font-weight="650" letter-spacing="-2.5">HUA-TING</text>
+    <text x="48" y="176" font-family="Segoe UI, Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#44584d" >Java Backend · AI Application Engineering · Practical Tools</text>
+    <path d="M48 204H1152" stroke="#d4dfd8"/>
+    <text x="48" y="244" font-family="Segoe UI, Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#52695b" >From Idea to Shippable Software — 从想法，到可交付的作品。</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="12" fill="none" stroke="#d4dfd8"/>
+</svg>

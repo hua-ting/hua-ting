@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-labelledby="title"><title id="title">Keep building, keep shipping.</title>
+
+  <rect width="1200" height="80" fill="#ffffff"/>
+  <path d="M0 1H1200" stroke="#d4dfd8"/>
+  <path d="M0 1h48" stroke="#375e48" stroke-width="2"/>
+  <text x="0" y="49" font-family="Segoe UI, Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#44584d" >Keep building, keep shipping.</text>
+  <text x="1200" y="49" font-family="Segoe UI, Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#52695b" text-anchor="end" letter-spacing="2">HUA-TING</text>
+</svg>
