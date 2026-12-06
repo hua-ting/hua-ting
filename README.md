@@ -19,7 +19,7 @@
 - **工程理念** · 从真实痛点出发，追求开箱即用、持续迭代的完整软件交付，不止于 Demo。
 - **当前状态** · 持续打磨开源工具与 AI Agent 工程项目，更多作品陆续整理开源中。
 
-## Featured Project
+## Featured Projects
 
 ### [拾光下载 · Shiguang Download](https://github.com/hua-ting/shiguang-download) [![Release](https://img.shields.io/github/v/release/hua-ting/shiguang-download?style=flat-square&color=10b981)](https://github.com/hua-ting/shiguang-download/releases) [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-43564f?style=flat-square)](https://github.com/hua-ting/shiguang-download/blob/main/LICENSE)
 
@@ -48,6 +48,30 @@ Windows 本地抖音批量下载与素材整理工具。一次完整的**全栈�
       <p><code>Node.js</code> · <code>Playwright</code> · <code>FFmpeg</code><br><code>JavaScript</code> · <code>C# Launcher</code></p>
       <p>本机处理 · 可配置任务队列<br>Windows x64 免安装包 · 完整源码</p>
       <a href="https://github.com/hua-ting/shiguang-download">查看实现 →</a> &nbsp; <a href="https://github.com/hua-ting/shiguang-download/releases">下载使用 →</a>
+    </td>
+  </tr>
+</table>
+
+### [PRISM · 漫绘萌灵抽卡台](https://github.com/hua-ting/prism-manga-gacha)
+
+零依赖纯前端打造的 **3D 全息手绘抽卡互动台**，集结 30 张原创萌灵，融合 Live2D 动眼、四品阶开卡演出与 3D 典藏展柜。
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <strong>互动亮点</strong>
+      <ul>
+        <li>三大手绘漫画系列 · 30 张萌灵典藏卡</li>
+        <li>拟真撕包、3D 全息视差与 Live2D 动眼</li>
+        <li>四品阶差异化演出与程序化合成音效</li>
+        <li>3D 典藏展柜、成就收集与战报海报导出</li>
+      </ul>
+    </td>
+    <td width="42%" valign="top">
+      <strong>技术与体验</strong>
+      <p><code>HTML5</code> · <code>CSS 3D</code> · <code>Canvas 2D</code><br><code>Web Audio</code> · <code>SVG Live2D</code></p>
+      <p>零外部运行时依赖 · 浏览器即开即玩<br>GitHub Actions 自动部署至 GitHub Pages</p>
+      <a href="https://hua-ting.github.io/prism-manga-gacha/">在线体验 →</a> &nbsp; <a href="https://github.com/hua-ting/prism-manga-gacha">查看源码 →</a>
     </td>
   </tr>
 </table>
