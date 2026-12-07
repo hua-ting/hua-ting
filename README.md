@@ -76,6 +76,30 @@ Windows 本地抖音批量下载与素材整理工具。一次完整的**全栈�
   </tr>
 </table>
 
+### [伴读 · 主动阅读书房](https://github.com/hua-ting/bandu-reading-studio)
+
+基于《如何阅读一本书》的**主动阅读工作台**，把检视阅读、分析阅读与四问复盘融入日常阅读，内置 AI 阅读教练、公版找书与书房小精灵。
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <strong>阅读与伴读</strong>
+      <ul>
+        <li>方法论分步引导 · AI 即时点评与读书复盘</li>
+        <li>本地阅读器、划线笔记、语音听书与书摘卡</li>
+        <li>公版书目检索 · 自定义书源与本地导入</li>
+        <li>四套阅读主题 · 书房小精灵与健康提醒</li>
+      </ul>
+    </td>
+    <td width="42%" valign="top">
+      <strong>技术与体验</strong>
+      <p><code>HTML5</code> · <code>CSS</code> · <code>Vanilla JS</code><br><code>IndexedDB</code> · <code>Service Worker</code></p>
+      <p>零外部 CSS/JS 框架依赖 · 本地存储优先<br>支持离线缓存 · AI 服务由用户自行配置</p>
+      <a href="https://hua-ting.github.io/bandu-reading-studio/">在线体验 →</a> &nbsp; <a href="https://github.com/hua-ting/bandu-reading-studio">查看源码 →</a>
+    </td>
+  </tr>
+</table>
+
 ## On the Horizon
 
 以下项目正在开发与整理，尚未发布；开源后会在这里补上仓库入口。
