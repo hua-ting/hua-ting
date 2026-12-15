@@ -21,6 +21,22 @@
 
 ## Featured Projects
 
+### Orbit · 个人工作台
+
+刷到一条值得借鉴的视频，我会先把链接分享到 Orbit，回到电脑再整理选题、做封面、排发布计划。**手机随手记，电脑接着做**，任务和创作资料可以通过局域网双向同步。
+
+| 今日工作台 | 长按加号，滑动选取 | 米洛的快捷指令 |
+| :---: | :---: | :---: |
+| ![Orbit 首页与今日待办](assets/orbit-home.png) | ![长按展开七个快捷操作](assets/orbit-menu.png) | ![米洛小屋的周报、改期与创作指令](assets/orbit-milo.png) |
+
+- **创作工坊** · 为小红书、B 站、抖音和微信公众号生成对应尺寸的封面，发布后回填数据。
+- **米洛小屋** · 让桌面小猫陪我专注，也能请它整理周报、查询项目进度，或预览待办改期。
+- **本地存储** · 支持离线使用、草稿恢复和加密备份。
+
+<code>Vue 3</code> · <code>TypeScript</code> · <code>Capacitor</code> · <code>Electron</code> · <code>IndexedDB</code>
+
+Android / Windows · 2.0 Beta · 个人项目，暂未开源
+
 ### [拾光下载 · Shiguang Download](https://github.com/hua-ting/shiguang-download) [![Release](https://img.shields.io/github/v/release/hua-ting/shiguang-download?style=flat-square&color=10b981)](https://github.com/hua-ting/shiguang-download/releases) [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-43564f?style=flat-square)](https://github.com/hua-ting/shiguang-download/blob/main/LICENSE)
 
 Windows 本地抖音批量下载与素材整理工具。一次完整的**全栈自动化与本地桌面端工程化交付实践**。
